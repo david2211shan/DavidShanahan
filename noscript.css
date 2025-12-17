@@ -1,0 +1,29 @@
+/* Fallback styling when JavaScript is disabled */
+body {
+	background: #1b1f22;
+	color: #ffffff;
+}
+
+#bg {
+	display: none;
+}
+
+#wrapper,
+#main,
+#footer {
+	transition: none !important;
+	animation: none !important;
+	filter: none !important;
+}
+
+#main {
+	padding: 2rem 1rem;
+}
+
+#main article {
+	display: block !important;
+	position: static;
+	margin: 1.5rem auto;
+	transform: none !important;
+	opacity: 1 !important;
+}

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>David Shanahan</title> <!-- this title will show up in the browser tab -->
+    <!-- charset meta tag specifies the character encoding for the HTML document -->
+    <meta charset="UTF-8">
+    <!-- the viewport meta tag below makes the website mobile-friendly -->
+    <!-- the content attribute specifies how the viewport should behave -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 , user-scalable=no">
+    
+    <link rel="stylesheet" href="assets/css/main.css"> 
+    <!-- link to external CSS file -->
+     <script async
+        src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+    </script>
+    <!-- script to load MathJax library for rendering mathematical notation -->
+
+    <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+            tex2jax: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            "HTML-CSS": { scale: 90 }
+        });
+
+    </script>
+    <noscript>
+        <link rel = "stylesheet" href= "noscript.css"/>  
+    </noscript>
+
+    <style>
+        body {
+            margin: 12px;
+        }   
+    </style>
+</head>
+<body>
+    
+    <!-- This div wraps the entire content of the page -->
+    <div id="wrapper">  
+        
+        <!-- This div contains the header section of the page -->
+        <header id="header">
+            <div class = "logo">
+                <!-- the class comes from Font Awesome -->
+                <span class="icon fa-book"></span>
+            </div>
+            <div class="content">   
+                <div class="inner">
+                    <h1>David Shanahan</h1>
+                    <p><br>ML, Sensors and Future Technologies</p>
+                </div>
+            </div>
+            <nav>   
+                <ul>
+                    <!-- multi page navigation -->
+                     <!--pros-->
+                        <!--Simpler mental model for users to understand-->
+                        <!--Easier to implement for larger websites with many pages-->
+                        <!--Better SEO and accessibility for search engines and screen readers-->
+                    <!--cons-->
+                        <!--Slower navigation between pages due to page reloads-->
+                        <!--more boilerplate code required for each page-->
+
+                    <!--<li><a href="index.html">Home</a></li> -->
+                    <!--<li><a href="about.html">About Me</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="teaching.html">Teaching</a></li>
+                    <li><a href="contact.html">Contact</a></li>-->
+
+                    <!-- single page navigation -->
+                     <!--pros-->
+                        <!--No page reloads needed for navigation between sections -->
+                        <!--Easier to implement for smaller websites with fewer pages -->
+                        <!--Better performance for single-page applications -->
+                    <!--cons-->
+                        <!--not ideal for large content -->
+                        <!--Requires JavaScript to be enabled -->
+
+                    
+                        
+
+
+                    <li><a href="#intro">About</a></li>
+                    <li><a href="#pub">Pub</a></li>
+                    <li><a href="#blog">Blog</a></li> 
+                    <li><a href="#cv">Résumé</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- <li><a href="#elements">Elements</a></li> -->
+                     
+                    <!--why mixing is bad? -->
+                    <!--Browser level conflict-->
+                    <!--java script logic breaks-->
+
+                    <!--mix only if-->
+                    <!--explicit route handling-->
+                    <!--history management-->
+                    <!--fallbacks   -->
+                    <!--hydration logic-->
+
+                </ul>
+            </nav>
+        </header>
+    
+    
+    <div id="main">
+        <article id="intro">
+            <!-- Intro Section -->
+            <h2 class="major">About Me</h2>
+            <p style = "font-size: 30px; font-family: Cambria, 'Hoefler Text', 'Liberation Serif', Times, 'Times New Roman', serif;">
+                <strong>David Shanahan</strong></p> 
+                <p>Research at UCC & Tyndall National Institute</p>
+            <p> <a href = "https://github.com/david2211shan">GitHub Profile</a></p>
+            <p style="font-size: 25px"><strong> Intro:  </strong></p>
+            <p>
+                I am a researcher specializing in machine learning, sensor technologies, and future tech innovations. 
+                My work focuses on developing advanced algorithms and systems to enhance data analysis and sensor performance across various applications.
+            </p>
+            <p><br></p> <p style="font-size: 25px"><strong>Research Interests:</strong></p> <p>Embedded Systems, Edge AI</p> </article>
+
+        <article id="pub">
+            <!-- Publications Section -->   
+            <h2 class="major">Academics</h2> 
+            <span class="image main"><img src="assets/images/pic02.jpg" alt="" />
+            </span> 
+            <p style="font-size: 25px">
+                <strong>Selected Papers:</strong>
+            </p>
+        </article>
+
+        <article id="blog">
+            <h2 class="major">Blog</h2> 
+            <span class="image main"><img src="assets/images/pic02.jpg" alt="" />
+            </span> 
+            <p>
+                <a href="#DLPPT">Introduction to Deep Learning (PPT)</a>.
+            </p> 
+            <!-- <p><a href="#SVM2">Another Perspective to View SVM (2)</a>.</p> <p><a href="#SVM">Another Perspective to View SVM (1)</a>.</p> --> 
+        </article>
+
+        <article id="DLPPT">
+            <h3 class="major">Another Perspective to View SVM (1)</h3>
+        </article>
+
+        <!-- About --> 
+        <article id="cv"> 
+            <h2 class="major">Résumé</h2> 
+            <span class="image main"><img src="assets/images/pic02.jpg" alt="" /></span> 
+            <p>
+                To read my résumé, <a href="assets/David_CV_SoftwareDev.pdf">please click here!
+                </a>
+            </p> 
+        </article>
+
+        <!-- Contact -->
+        <article id="contact">
+            <h2 class="major">Contact Me</h2>
+            <form method="post" action="#">
+                <div class="field half first">
+                    <label for="name">Name</label>
+                    <input type="text" name="name" id="name" />
+                </div>
+                <div class="field half">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" />
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="4"></textarea>
+                </div>
+                <ul class="actions">
+                    <li><input type="submit" value="Send Message" class="special" /></li>
+                    <li><input type="reset" value="Reset" /></li>
+                </ul>
+
+            </form>
+            <ul class="icons">
+                <li><a href="http://j.map.baidu.com/2jhxk" class="icon fa-map-marker"><span class="label">Address</span></a></li>
+                <li><a href="mailto:davidshanahan2001@gmail.com" class="icon fa-envelope-square"><span class="label">Email</span></a></li>
+                <li><a href="https://www.linkedin.com/in/david-shanahan-89731a184/" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+                <li><a href="https://github.com/david2211shan" class="icon fa-github"><span class="label">GitHub</span></a></li>
+
+            </ul>
+        </article>
+        
+    </div>
+    <footer id="footer">
+        <p class="copyright">&copy; David Shanahan. All rights reserved.</p>
+    </footer>
+    </div> <!-- end of wrapper -->
+    <div id="bg"></div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/skel.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
